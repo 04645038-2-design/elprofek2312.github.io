@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartesianMaster | Aprende Jugando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Cartesian<span>Master</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#tutorial">Tutorial</a></li>
+            <li><a href="#desafio" class="btn-nav">Jugar Ahora</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <h1>Domina el Plano Cartesiano</h1>
+        <p>Ubica puntos en los ejes X e Y de forma divertida y rápida.</p>
+        <a href="#desafio" class="cta-button">Empezar Desafío</a>
+    </header>
+
+    <section id="desafio" class="game-section">
+        <h2>Sección de Desafío</h2>
+        <p>Haz clic en el plano para ubicar el punto: <span id="target-coords"><strong>(?, ?)</strong></span></p>
+        
+        <div class="canvas-container">
+            <canvas id="cartesianCanvas" width="400" height="400"></canvas>
+            <div id="feedback" class="feedback"></div>
+        </div>
+
+        <div class="controls">
+    <button onclick="generateChallenge()" class="btn-reset">Nuevo Punto</button>
+    <p>Puntaje Actual: <span id="score">0</span></p>
+    <p><strong>Récord Máximo: <span id="high-score">0</span></strong></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
